@@ -58,3 +58,11 @@ buck-out/
 
 # CocoaPods
 /ios/Pods/
+
+# Release artifacts and signing keys (never commit)
+android/app/release/
+*.apk
+*.aab
+*.jks
+.env
+.env.*
