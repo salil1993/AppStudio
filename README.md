@@ -1,6 +1,17 @@
-# AppStudio
+<h1 align="center">🍽️ AppStudio</h1>
 
-A React Native point-of-sale style mobile app for restaurant table ordering: staff sign in against a configurable backend, pick a table, browse menu categories and build a cart.
+<p align="center">
+  <strong>A React Native point-of-sale style mobile app for restaurant table ordering:</strong>
+  staff sign in against a configurable backend, pick a table, browse menu categories and build a cart.
+</p>
+
+<p align="center">
+  <img alt="React Native" src="https://img.shields.io/badge/React_Native-0.67-61DAFB?logo=react&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-17-61DAFB?logo=react&logoColor=white">
+  <img alt="Redux" src="https://img.shields.io/badge/Redux-react--redux_7-764ABC?logo=redux&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black">
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white">
+</p>
 
 ## Features
 
@@ -11,31 +22,40 @@ A React Native point-of-sale style mobile app for restaurant table ordering: sta
 - Settings screen with tab navigation
 - Token-based API client (Bearer token) with Redux state management
 
-## Tech stack
+## Tech Stack
 
-- React Native 0.67 / React 17 (JavaScript)
-- Redux (`react-redux`, `redux-thunk`)
-- `react-native-router-flux` for navigation
-- AsyncStorage, NetInfo, `rn-fetch-blob`, `react-native-flash-message`
-- Jest, ESLint, Prettier
+| Area | Choice |
+| --- | --- |
+| Framework | React Native 0.67, React 17 (JavaScript) |
+| State | Redux (`react-redux`, `redux-thunk`) |
+| Navigation | `react-native-router-flux` |
+| Device / networking | AsyncStorage, NetInfo, `rn-fetch-blob`, `react-native-flash-message` |
+| Quality | Jest, ESLint, Prettier |
 
-## Getting started
+## Getting Started
 
 Prerequisites: Node.js, the [React Native environment setup](https://reactnative.dev/docs/environment-setup) and an Android emulator or device. Only the Android native project is included in this repository.
 
-```bash
-git clone https://github.com/salil1993/AppStudio.git
-cd AppStudio
-npm install
-npm start          # Metro bundler
-npm run android    # in a second terminal
-```
+1. Clone and install:
 
-The backend base URL is set in `src/EndPoints.js` (`BASE_URL`, currently a local network address). Point it at your own server before running; the app expects the endpoints listed above plus `/User/AuthenticateUser` for login.
+   ```bash
+   git clone https://github.com/salil1993/AppStudio.git
+   cd AppStudio
+   npm install
+   ```
+
+2. Point the app at your backend. The base URL is set in `src/EndPoints.js` (`BASE_URL`, currently a local network address). The app expects the endpoints listed above plus `/User/AuthenticateUser` for login.
+
+3. Start Metro, then run on Android in a second terminal:
+
+   ```bash
+   npm start
+   npm run android
+   ```
 
 Other scripts: `npm test`, `npm run lint`.
 
-## Project structure
+## Project Structure
 
 ```
 src/
@@ -50,6 +70,6 @@ android/                 native Android project
 assets/                  images
 ```
 
-## Author
+---
 
-Salil Samdarshy - https://github.com/salil1993
+Built by **[Salil Samdarshy](https://github.com/salil1993)**
